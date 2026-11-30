@@ -10,7 +10,7 @@ Simulação de sistema de **Gestão de Rede Credenciada** e **Gestão Médica** 
 - **Gestão e Versionamento:** Jira e GitHub
 
 ## Estrutura do Projeto
-- `docs/`: documentação por etapas (`parte-1-planejamento.md`, `parte-2-modelagem-arquitetura.md`, `parte-4-frontend-angular.md`, `parte-5-devops-qualidade-homologacao.md`)
+- `docs/`: documentação por etapas (`parte-1-planejamento.md`, `parte-2-modelagem-arquitetura.md`, `parte-3-backend-regras-testes.md`, `parte-4-frontend-angular.md`, `parte-5-devops-qualidade-homologacao.md`, `parte-6-encerramento-e-entrevista.md`)
 - `backend/app/`: modelos de domínio (`models.py`) e regras de validação da solicitação (`rules.py`)
 - `backend/tests/`: testes automatizados das regras de negócio (`test_rules.py`)
 
